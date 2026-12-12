@@ -1,0 +1,75 @@
+{
+  "case_id": "one-autumn-example",
+  "buildings": {
+    "ZJ12": {
+      "property_name": "紫荆学生公寓12号楼",
+      "floors": {
+        "1": [
+          [
+            "ZJ12-101A"
+          ]
+        ]
+      },
+      "gender": "F",
+      "installed_beds": 4,
+      "temporary": false
+    }
+  },
+  "rooms": {
+    "ZJ12-101A": "ZJ12"
+  },
+  "room_capacity": {},
+  "students": {
+    "202300001": {
+      "name": "Alice",
+      "department": "Math",
+      "gender": "F",
+      "first_year": 2023,
+      "end_year": 2029
+    },
+    "202200004": {
+      "name": "Emma",
+      "department": "Math",
+      "gender": "F",
+      "first_year": 2022,
+      "end_year": 2026
+    }
+  },
+  "previous": {
+    "202300001": "ZJ12-101A",
+    "202200004": "ZJ12-101A"
+  },
+  "years": [
+    {
+      "year": 2026,
+      "rates_bp": {
+        "fifth_year": 200,
+        "minimum_vacancy": 150,
+        "reserve": 520
+      },
+      "beds": {},
+      "minimum_vacancy": {
+        "ZJ12": 1
+      },
+      "reserve": {
+        "ZJ12": 1
+      },
+      "transfers": {},
+      "pinned_blocks": {},
+      "preferred_blocks": {},
+      "fixed": {
+        "202300001": "ZJ12-101A"
+      }
+    }
+  ],
+  "max_department_buildings": 2,
+  "weights": {
+    "move": 2,
+    "repeated_move": 6,
+    "reserve_shortfall": 3,
+    "temporary_block_year": 1,
+    "outside_preferred": 1,
+    "unmet_request": 0,
+    "changed_offer": 0
+  }
+}

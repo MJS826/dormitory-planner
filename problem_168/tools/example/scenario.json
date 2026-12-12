@@ -1,0 +1,24 @@
+{
+  "case_id": "renovation-example",
+  "buildings": {
+    "ZJ12": {"property_name": "紫荆学生公寓12号楼", "floors": {"1": [["ZJ12-101A"]]}, "gender": "F", "installed_beds": 4, "temporary": false},
+    "ZJ4": {"property_name": "紫荆学生公寓4号楼", "floors": {"1": [["ZJ4-102A"]]}, "gender": "F", "installed_beds": 4, "temporary": false},
+    "ZJ2": {"property_name": "紫荆学生公寓2号楼", "floors": {"3": [["ZJ2-304B"]]}, "gender": "M", "installed_beds": 3, "temporary": false}
+  },
+  "rooms": {"ZJ12-101A": "ZJ12", "ZJ4-102A": "ZJ4", "ZJ2-304B": "ZJ2"},
+  "room_capacity": {"ZJ2-304B": 3},
+  "students": {
+    "202300001": {"name": "Alice", "department": "Math", "gender": "F", "first_year": 2023, "end_year": 2029},
+    "202600002": {"name": "Grace", "department": "Physics", "gender": "F", "first_year": 2026, "end_year": 2030},
+    "202700003": {"name": "Ben", "department": "Physics", "gender": "M", "first_year": 2027, "end_year": 2031},
+    "202200004": {"name": "Emma", "department": "Math", "gender": "F", "first_year": 2022, "end_year": 2026}
+  },
+  "previous": {"202300001": "ZJ12-101A", "202200004": "ZJ12-101A"},
+  "years": [
+    {"year": 2026, "rates_bp": {"fifth_year": 200, "minimum_vacancy": 150, "reserve": 520}, "beds": {}, "minimum_vacancy": {"ZJ12": 1, "ZJ4": 1, "ZJ2": 1}, "reserve": {"ZJ12": 1, "ZJ4": 1, "ZJ2": 1}, "transfers": {}, "pinned_blocks": {}, "preferred_blocks": {}, "fixed": {"202300001": "ZJ12-101A"}},
+    {"year": 2027, "rates_bp": {"fifth_year": 200, "minimum_vacancy": 150, "reserve": 520}, "beds": {"ZJ12-101A": 0, "ZJ2-304B": 2}, "minimum_vacancy": {"ZJ12": 0, "ZJ4": 1, "ZJ2": 1}, "reserve": {"ZJ12": 0, "ZJ4": 1, "ZJ2": 1}, "transfers": {"202300001": "Physics"}, "pinned_blocks": {}, "preferred_blocks": {}, "fixed": {}},
+    {"year": 2028, "rates_bp": {"fifth_year": 350, "minimum_vacancy": 200, "reserve": 600}, "beds": {}, "minimum_vacancy": {"ZJ12": 1, "ZJ4": 1, "ZJ2": 1}, "reserve": {"ZJ12": 1, "ZJ4": 1, "ZJ2": 1}, "transfers": {}, "pinned_blocks": {}, "preferred_blocks": {"Physics": {"F": "ZJ12"}}, "fixed": {}}
+  ],
+  "max_department_buildings": 2,
+  "weights": {"move": 2, "repeated_move": 6, "reserve_shortfall": 3, "temporary_block_year": 1, "outside_preferred": 1, "unmet_request": 0, "changed_offer": 0}
+}
